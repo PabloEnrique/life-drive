@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.idea/
+.vscode/
+*.log
+*.tsbuildinfo
+
